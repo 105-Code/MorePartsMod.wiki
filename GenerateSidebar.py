@@ -17,7 +17,7 @@ def getTree(path, sidebar="",prefix="", add_folder=True):
     filename = file.split('.')[0]
 
     if os.path.isfile(file_path):
-      sidebar += "{}* [{}](./{})\n".format(prefix,filename,file)
+      sidebar += "{}* [{}](./{})\n".format(prefix,filename,filename)
       continue
 
     sidebar += getTree(os.path.join(path,file),prefix="{}* ".format(prefix))

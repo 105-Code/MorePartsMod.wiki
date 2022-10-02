@@ -1,4 +1,4 @@
 ## Menu
-* [Home](./Home.md)
+* [Home](./Home)
 *  Modules
-* * [TelecommunicationDishModule](./TelecommunicationDishModule.md)
+* * [TelecommunicationDishModule](./TelecommunicationDishModule)
