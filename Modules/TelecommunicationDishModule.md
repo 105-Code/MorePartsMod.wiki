@@ -19,9 +19,9 @@ It is necessary to add a couple of variables for a correct operation. The follow
 ### Flow Module
 Telecommunication Module needs to implement electricity from Electricity Part Pack.   
 
-![flow-module](../Images/Modules/telecom-flow-module.png)  
+![Imgur](https://i.imgur.com/504I52Km.png)
   
 ## Part Component
 In the part component it is necessary to add an empty OnParts.  
 
-![flow-module](../Images/Modules/telecom-part-compoennt.png)    
+![Imgur](https://i.imgur.com/5U8P5nwm.png)
